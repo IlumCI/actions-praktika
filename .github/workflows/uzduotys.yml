@@ -1,0 +1,7 @@
+name: Uzduotys
+on: push
+jobs:
+  uzduotys:
+    runs-on: ubuntu-latest
+    steps:
+    - run: echo 'Uzduotys'
