@@ -1,0 +1,9 @@
+name: Projekto patikra
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@4
+      - run: ./failai/projekto-test.sh
